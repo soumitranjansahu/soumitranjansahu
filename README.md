@@ -1,6 +1,6 @@
 <h1>Hi, I'm Soumit Sahu 👋</h1>
 
-**Soumit Ranjan Sahu, Flutter and mobile app developer from Bhubaneswar, India.** Mobile App Developer at NexoGreen Tech and freelancing since 2023. I turn "wait, why doesn't this app exist" into apps people actually download: 50+ shipped solo, from first wireframe to the Play Store and App Store.
+**Soumit Ranjan Sahu, Flutter and mobile app developer from Bhubaneswar, India.** Full-time freelance app developer since 2023. I turn "wait, why doesn't this app exist" into apps people actually download: 50+ shipped solo, from first wireframe to the Play Store and App Store.
 
 🌐 [soumitsahu.com](https://soumitsahu.com) &nbsp;·&nbsp; 👤 [About me](https://soumitsahu.com/about/) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/soumitranjansahu/) &nbsp;·&nbsp; ✉️ [hello@soumitsahu.com](mailto:hello@soumitsahu.com) &nbsp;·&nbsp; 📅 [Book a free intro call](https://soumitsahu.com/#contact)
 
